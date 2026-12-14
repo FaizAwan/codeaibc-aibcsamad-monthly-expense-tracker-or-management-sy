@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpendTrack – Smart Monthly Expense Tracker &amp; Budgeting App</title>
+<meta name="description" content="SpendTrack is a smart monthly expense tracker: record income and expenses, set budgets, track savings goals and bills, and get financial reports and insights.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://codeaibc.commandercity.org/spendtrack/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SpendTrack – Smart Monthly Expense Tracker">
+<meta property="og:description" content="Track expenses, budgets, savings goals and bills with clear reports and insights.">
+<meta property="og:url" content="https://codeaibc.commandercity.org/spendtrack/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SpendTrack – Smart Monthly Expense Tracker">
+<meta name="twitter:description" content="Track expenses, budgets, savings goals and bills with clear reports and insights.">
+<meta name="theme-color" content="#4c1d95">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"SpendTrack","applicationCategory":"FinanceApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Smart monthly expense tracker with budgets, savings goals, recurring bills, reports and insights."}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="visually-hidden-focusable" href="#view">Skip to main content</a>
+<div class="app-shell d-flex" id="appShell">
+  <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+    <div class="sidebar-head d-flex align-items-center gap-2">
+      <span class="brand-mark"><i class="bi bi-wallet2"></i></span>
+      <span class="brand-name fw-bold">SpendTrack</span>
+      <button class="btn btn-sm btn-link text-sidebar d-lg-none ms-auto" id="sidebarClose" aria-label="Close menu"><i class="bi bi-x-lg"></i></button>
+    </div>
+    <nav class="sidebar-nav flex-grow-1" id="sideNav"></nav>
+    <div class="sidebar-foot small text-sidebar-emphasis" id="sideFoot"></div>
+  </aside>
+  <div class="sidebar-overlay" id="sidebarOverlay" hidden></div>
+  <div class="main-col d-flex flex-column flex-grow-1 min-vw-0">
+    <header class="topbar sticky-top" id="topbar">
+      <div class="d-flex align-items-center gap-2 gap-md-3 w-100">
+        <button class="btn btn-icon d-lg-none" id="sidebarOpen" aria-label="Open menu" aria-controls="sidebar"><i class="bi bi-list"></i></button>
+        <button class="btn btn-icon d-none d-lg-inline-flex" id="collapseBtn" aria-label="Collapse sidebar"><i class="bi bi-layout-sidebar"></i></button>
+        <form class="topbar-search flex-grow-1" role="search" id="topSearchForm">
+          <i class="bi bi-search" aria-hidden="true"></i>
+          <input type="search" class="form-control" id="topSearch" placeholder="Search transactions…" aria-label="Search transactions">
+        </form>
+        <div class="dropdown" id="bellWrap"></div>
+        <button class="btn btn-icon" id="themeBtn" aria-label="Toggle dark mode"><i class="bi bi-moon-stars"></i></button>
+        <div class="dropdown" id="userMenu"></div>
+      </div>
+    </header>
+    <main id="view" class="flex-grow-1 page-host" tabindex="-1"></main>
+    <footer class="app-footer small text-center py-3">SpendTrack — your data stays in this browser in preview mode.</footer>
+  </div>
+</div>
+<div class="toast-container position-fixed bottom-0 end-0 p-3" id="toasts" aria-live="polite"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="js/store.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/pages-auth.js"></script>
+<script src="js/pages-core.js"></script>
+<script src="js/pages-more.js"></script>
+<script src="js/pages-extra.js"></script>
+<script src="js/pages-account.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
